@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loop Prompt Optimizer"
+  short_description: "Make prompts loop-ready with clear goals"
+  default_prompt: "Use $loop-prompt-optimizer to turn this draft prompt into a loop-ready version with a /goal block."
